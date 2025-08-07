@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalila Ayu - Informatika Kelas 12</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #a2d4f5, #0077be);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 2rem;
+            background-color: rgba(0, 119, 190, 0.9);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        nav {
+            text-align: center;
+            background-color: rgba(0, 119, 190, 0.8);
+            padding: 1rem 0;
+        }
+        nav button {
+            background-color: #00bfff;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            margin: 0 0.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        section {
+            display: none;
+            padding: 2rem;
+        }
+        section.active {
+            display: block;
+        }
+        .card {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 1rem;
+            margin: 1rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #ffdd57;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kalila Ayu</h1>
+        <p>Siswa Kelas XII Informatika 1, SMA N 1 Purwodadi</p>
+    </header>
+    <nav>
+        <button onclick="showPage('profil')">Profil</button>
+        <button onclick="showPage('materi')">Materi</button>
+    </nav>
+    <section id="profil" class="active">
+        <div class="card">
+            <h2>Informasi Pribadi</h2>
+            <p><strong>Nama:</strong> Kalila Ayu</p>
+            <p><strong>Kelas:</strong> XII Informatika 1</p>
+            <p><strong>Sekolah:</strong> SMA N 1 Purwodadi</p>
+        </div>
+    </section>
+    <section id="materi">
+        <div class="card">
+            <h2>Revolusi Industri 4.0</h2>
+            <p>Transformasi digital yang menggabungkan dunia fisik, digital, dan biologis, seperti IoT, AI, Big Data, dan Cloud Computing.</p>
+        </div>
+        <div class="card">
+            <h2>Big Data</h2>
+            <p>Data dalam jumlah besar dan kompleks, ditandai dengan 5V: Volume, Velocity, Variety, Veracity, dan Value.</p>
+        </div>
+        <div class="card">
+            <h2>Artificial Intelligence (AI)</h2>
+            <p>Kemampuan mesin untuk meniru kecerdasan manusia seperti belajar, mengenali suara/gambar, dan membuat keputusan.</p>
+        </div>
+        <div class="card">
+            <h2>Cloud Computing</h2>
+            <p>Layanan komputasi berbasis internet yang fleksibel dan hemat biaya seperti Google Drive dan AWS.</p>
+        </div>
+    </section>
+    <script>
+        function showPage(id) {
+            document.querySelectorAll('section').forEach(sec => {
+                sec.classList.remove('active');
+            });
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+</body>
+</html>
